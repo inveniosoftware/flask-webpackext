@@ -2,21 +2,6 @@
  Flask-WebpackExt
 ==================
 
-.. image:: https://img.shields.io/travis/inveniosoftware/flask-webpackext.svg
-        :target: https://travis-ci.org/inveniosoftware/flask-webpackext
-
-.. image:: https://img.shields.io/coveralls/inveniosoftware/flask-webpackext.svg
-        :target: https://coveralls.io/r/inveniosoftware/flask-webpackext
-
-.. image:: https://img.shields.io/github/tag/inveniosoftware/flask-webpackext.svg
-        :target: https://github.com/inveniosoftware/flask-webpackext/releases
-
-.. image:: https://img.shields.io/pypi/dm/flask-webpackext.svg
-        :target: https://pypi.python.org/pypi/flask-webpackext
-
-.. image:: https://img.shields.io/github/license/inveniosoftware/flask-webpackext.svg
-        :target: https://github.com/inveniosoftware/flask-webpackext/blob/master/LICENSE
-
 Webpack integration for Flask.
 
 Flask-WebpackExt makes it easy to interface with your existing Webpack project
