@@ -1,0 +1,10 @@
+runs:
+  using: composite
+  steps:
+    - name: Install Nodejs
+      uses: actions/setup-node@v7
+      with:
+        node-version: 24
+    - name: Install global webpack (26.04 image doesn't ship it)
+      run: npm install -g webpack@5 webpack-cli@7
+      shell: bash
