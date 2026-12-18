@@ -34,13 +34,13 @@ webpack = "flask_webpackext.cli:webpack"
 [project.optional-dependencies]
 docs = []
 tests = [
-  "coverage>=4.0",
+  "coverage>=7.0,<8",
   "isort>=4.3.21",
   "pydocstyle>=1.0.0",
   "pytest-black>=0.6.0",
   "pytest-cache>=1.0",
-  "pytest-cov>=1.8.0",
-  "pytest>=2.8.0,<9",
+  "pytest-cov>=7.1.0",
+  "pytest>=6.0,<9",
   "sphinx-click>=1.4.0",
   "sphinx>=4.5",
 ]
